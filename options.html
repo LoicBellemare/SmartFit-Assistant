@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFit Assistant - Settings</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎯 SmartFit Assistant</h1>
+            <p>Advanced Settings & Data Management</p>
+        </header>
+        <div class="content">
+            <div class="settings-grid">
+                <div class="settings-card">
+                    <h3>👤 Account Settings</h3>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <h4>Display Name</h4>
+                            <p>Your name as shown in the extension</p>
+                        </div>
+                        <div class="setting-control">
+                            <input type="text" id="displayName" class="setting-input" placeholder="Enter your name">
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <h4>Email Address</h4>
+                            <p>For account notifications and updates</p>
+                        </div>
+                        <div class="setting-control">
+                            <input type="email" id="emailAddress" class="setting-input" placeholder="your@email.com">
+                        </div>
+                    </div>
+                </div>
+                <div class="settings-card">
+                    <h3>⚙️ Preferences</h3>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <h4>Default Unit</h4>
+                            <p>Preferred measurement unit</p>
+                        </div>
+                        <div class="setting-control">
+                            <select id="defaultUnit" class="setting-select">
+                                <option value="inches">Inches</option>
+                                <option value="centimeters">Centimeters</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <h4>Notifications</h4>
+                            <p>Receive fit analysis notifications</p>
+                        </div>
+                        <div class="setting-control">
+                            <label class="toggle">
+                                <input type="checkbox" id="notifications">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="actions">
+                <button id="saveSettings" class="btn primary">💾 Save All Settings</button>
+                <button id="backToExtension" class="btn secondary">← Back to Extension</button>
+            </div>
+        </div>
+    </div>
+    <script src="options.js"></script>
+</body>
+</html>

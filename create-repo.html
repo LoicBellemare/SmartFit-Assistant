@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create GitHub Repository - SmartFit Assistant</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; background: #f5f5f5; }
+        .container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; margin-bottom: 30px; }
+        .step { background: #f8f9fa; padding: 20px; margin: 15px 0; border-radius: 8px; border-left: 4px solid #007bff; }
+        .step h3 { color: #007bff; margin-top: 0; }
+        .button { background: #28a745; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; display: inline-block; margin: 10px 5px; }
+        .button:hover { background: #218838; }
+        .file-list { background: #e9ecef; padding: 15px; border-radius: 5px; font-family: monospace; font-size: 14px; }
+        .warning { background: #fff3cd; border: 1px solid #ffeaa7; padding: 15px; border-radius: 5px; margin: 15px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 SmartFit Assistant - GitHub Setup</h1>
+        
+        <div class="step">
+            <h3>Step 1: Create Repository</h3>
+            <p>Click the button below to go directly to GitHub and create a new repository:</p>
+            <a href="https://github.com/new" target="_blank" class="button">Create New Repository on GitHub</a>
+            <div class="warning">
+                <strong>Repository Settings:</strong><br>
+                • Name: <code>SmartFit-Assistant</code><br>
+                • Description: <code>AI-powered Chrome extension for clothing fit analysis</code><br>
+                • Make it Public<br>
+                • DO NOT initialize with README
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>Step 2: Upload Files</h3>
+            <p>After creating the repository, upload all these files from <code>C:\Users\loicb\ClothingApp\</code>:</p>
+            <div class="file-list">
+manifest.json
+popup.html
+popup.css
+popup.js
+content.js
+background.js
+options.html
+options.js
+README.md
+package.json
+.gitignore
+build.js
+deploy.js
+push-to-github.ps1
+push-github.bat
+github-setup-instructions.txt
+create-repo.html
+icons/ (folder)
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>Step 3: Install Extension</h3>
+            <p>After uploading, download the repository and install in Chrome:</p>
+            <ol>
+                <li>Click "Code" → "Download ZIP"</li>
+                <li>Extract the ZIP file</li>
+                <li>Open Chrome → <code>chrome://extensions/</code></li>
+                <li>Enable "Developer mode"</li>
+                <li>Click "Load unpacked"</li>
+                <li>Select the extracted folder</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>🎉 You're Done!</h3>
+            <p>Your SmartFit Assistant Chrome extension will be available on GitHub and ready to install!</p>
+            <p><strong>Repository URL:</strong> <code>https://github.com/YOUR_USERNAME/SmartFit-Assistant</code></p>
+        </div>
+    </div>
+</body>
+</html>

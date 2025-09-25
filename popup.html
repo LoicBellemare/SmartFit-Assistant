@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFit Assistant</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Authentication Screen -->
+        <div id="authScreen" class="screen active">
+            <header class="header">
+                <div class="logo">
+                    <h1>🎯 SmartFit Assistant</h1>
+                    <p>AI-powered clothing fit analysis</p>
+                </div>
+            </header>
+
+            <main class="auth-content">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">Sign In</button>
+                    <button class="tab-btn" data-tab="signup">Sign Up</button>
+                </div>
+
+                <!-- Login Form -->
+                <div id="loginForm" class="auth-form active">
+                    <div class="input-group">
+                        <input type="email" id="loginEmail" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="loginPassword" placeholder="Password" required>
+                    </div>
+                    <button id="loginBtn" class="auth-btn primary">Sign In</button>
+                    
+                    <div class="divider">
+                        <span>or continue with</span>
+                    </div>
+                    
+                    <div class="social-auth">
+                        <button id="googleLogin" class="social-btn google">
+                            <span class="icon">G</span>
+                            <span>Google</span>
+                        </button>
+                        <button id="facebookLogin" class="social-btn facebook">
+                            <span class="icon">f</span>
+                            <span>Facebook</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Signup Form -->
+                <div id="signupForm" class="auth-form">
+                    <div class="input-group">
+                        <input type="text" id="signupName" placeholder="Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="signupEmail" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="signupPassword" placeholder="Password" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" required>
+                    </div>
+                    <button id="signupBtn" class="auth-btn primary">Sign Up</button>
+                    
+                    <div class="divider">
+                        <span>or continue with</span>
+                    </div>
+                    
+                    <div class="social-auth">
+                        <button id="googleSignup" class="social-btn google">
+                            <span class="icon">G</span>
+                            <span>Google</span>
+                        </button>
+                        <button id="facebookSignup" class="social-btn facebook">
+                            <span class="icon">f</span>
+                            <span>Facebook</span>
+                        </button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Main App Screen -->
+        <div id="mainScreen" class="screen">
+            <header class="header">
+                <div class="logo">
+                    <h1>🎯 SmartFit Assistant</h1>
+                    <div class="user-info">
+                        <span id="userName">Welcome!</span>
+                        <button id="logoutBtn" class="logout-btn">Logout</button>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <!-- Navigation Tabs -->
+                <div class="nav-tabs">
+                    <button class="nav-tab active" data-tab="measurements">📏 Measurements</button>
+                    <button class="nav-tab" data-tab="analysis">🔍 Analysis</button>
+                    <button class="nav-tab" data-tab="settings">⚙️ Settings</button>
+                </div>
+
+                <!-- Measurements Tab -->
+                <div id="measurementsTab" class="tab-content active">
+                    <div class="section-header">
+                        <h3>Body Measurements</h3>
+                        <div class="unit-toggle">
+                            <label class="toggle">
+                                <input type="checkbox" id="unitToggle">
+                                <span class="slider">
+                                    <span class="unit-label">in</span>
+                                    <span class="unit-label">cm</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="measurement-guide">
+                        <button id="showGuide" class="guide-btn">📖 View Measurement Guide</button>
+                    </div>
+
+                    <form id="measurementsForm" class="measurements-form">
+                        <div class="measurement-group">
+                            <label for="bust">Bust</label>
+                            <input type="number" id="bust" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="waist">Waist</label>
+                            <input type="number" id="waist" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="hip">Hip</label>
+                            <input type="number" id="hip" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="neck">Neck</label>
+                            <input type="number" id="neck" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="shoulder">Shoulder</label>
+                            <input type="number" id="shoulder" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="frontWaistLength">Front Waist Length</label>
+                            <input type="number" id="frontWaistLength" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="sleeve">Sleeve Length</label>
+                            <input type="number" id="sleeve" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="arm">Arm Circumference</label>
+                            <input type="number" id="arm" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="legInseam">Leg Inseam</label>
+                            <input type="number" id="legInseam" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="outerLeg">Outer Leg</label>
+                            <input type="number" id="outerLeg" step="0.1" placeholder="0.0" required>
+                        </div>
+                        <div class="measurement-group">
+                            <label for="shoulderToFloor">Shoulder to Floor</label>
+                            <input type="number" id="shoulderToFloor" step="0.1" placeholder="0.0" required>
+                        </div>
+                    </form>
+
+                    <div class="form-actions">
+                        <button id="saveMeasurements" class="btn primary">Save Measurements</button>
+                        <button id="loadMeasurements" class="btn secondary">Load Saved</button>
+                    </div>
+                </div>
+
+                <!-- Analysis Tab -->
+                <div id="analysisTab" class="tab-content">
+                    <div class="analysis-controls">
+                        <div class="fit-preference">
+                            <h4>Fit Preference</h4>
+                            <div class="fit-options">
+                                <label class="fit-option">
+                                    <input type="radio" name="fitPreference" value="adjusted" checked>
+                                    <span class="fit-label">Adjusted Fit</span>
+                                </label>
+                                <label class="fit-option">
+                                    <input type="radio" name="fitPreference" value="regular">
+                                    <span class="fit-label">Regular Fit</span>
+                                </label>
+                                <label class="fit-option">
+                                    <input type="radio" name="fitPreference" value="loose">
+                                    <span class="fit-label">Loose Fit</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="size-selection">
+                            <h4>Clothing Size</h4>
+                            <select id="sizeSelect" class="size-select">
+                                <option value="">Select Size</option>
+                                <option value="XXS">XXS</option>
+                                <option value="XS">XS</option>
+                                <option value="S">S</option>
+                                <option value="M">M</option>
+                                <option value="L">L</option>
+                                <option value="XL">XL</option>
+                                <option value="XXL">XXL</option>
+                                <option value="XXXL">XXXL</option>
+                            </select>
+                        </div>
+
+                        <div class="analysis-actions">
+                            <button id="startAnalysis" class="btn primary" disabled>Start Analysis</button>
+                            <button id="restartAnalysis" class="btn secondary" style="display: none;">Restart</button>
+                        </div>
+                    </div>
+
+                    <div id="analysisResults" class="analysis-results" style="display: none;">
+                        <h4>Fit Analysis Result</h4>
+                        <div id="analysisOutput" class="analysis-output"></div>
+                    </div>
+
+                    <div id="analysisLoading" class="analysis-loading" style="display: none;">
+                        <div class="loading-spinner"></div>
+                        <p>Analyzing fit compatibility...</p>
+                    </div>
+                </div>
+
+                <!-- Settings Tab -->
+                <div id="settingsTab" class="tab-content">
+                    <div class="settings-section">
+                        <h4>Account Settings</h4>
+                        <div class="setting-item">
+                            <label>Name</label>
+                            <input type="text" id="userNameInput" class="setting-input">
+                        </div>
+                        <div class="setting-item">
+                            <label>Email</label>
+                            <input type="email" id="userEmailInput" class="setting-input">
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h4>Preferences</h4>
+                        <div class="setting-item">
+                            <label>Default Unit</label>
+                            <select id="defaultUnit" class="setting-select">
+                                <option value="inches">Inches</option>
+                                <option value="centimeters">Centimeters</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label>Notifications</label>
+                            <label class="toggle">
+                                <input type="checkbox" id="notificationsToggle">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-actions">
+                        <button id="saveSettings" class="btn primary">Save Settings</button>
+                        <button id="exportData" class="btn secondary">Export Data</button>
+                        <button id="importData" class="btn secondary">Import Data</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Measurement Guide Modal -->
+        <div id="guideModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>📏 Measurement Guide</h3>
+                    <button id="closeGuide" class="close-btn">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="guide-section">
+                        <h4>How to Measure</h4>
+                        <ul>
+                            <li><strong>Bust:</strong> Around the fullest part of your chest</li>
+                            <li><strong>Waist:</strong> Around the narrowest part of your waist</li>
+                            <li><strong>Hip:</strong> Around the fullest part of your hips</li>
+                            <li><strong>Neck:</strong> Around the base of your neck</li>
+                            <li><strong>Shoulder:</strong> From shoulder point to shoulder point</li>
+                            <li><strong>Front Waist Length:</strong> From shoulder to waist in front</li>
+                            <li><strong>Sleeve Length:</strong> From shoulder to wrist</li>
+                            <li><strong>Arm Circumference:</strong> Around the fullest part of your upper arm</li>
+                            <li><strong>Leg Inseam:</strong> Inside leg from crotch to ankle</li>
+                            <li><strong>Outer Leg:</strong> Outside leg from waist to ankle</li>
+                            <li><strong>Shoulder to Floor:</strong> From shoulder to floor</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
